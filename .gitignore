@@ -1,0 +1,5 @@
+terraform.exe
+terraform.tfvars
+.terraform/
+*.tfstate
+*.tfstate.backup
